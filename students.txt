@@ -1,0 +1,14 @@
+Name : mahendra
+Roll : 9
+Marks : [91.0, 92.0, 89.0]
+Total : 272.0
+Percentage : 90.67
+Grade : A+
+----------------------------------------
+Name : abhi
+Roll : 12
+Marks : [78.0, 98.0, 76.0]
+Total : 252.0
+Percentage : 84.00
+Grade : A
+----------------------------------------
